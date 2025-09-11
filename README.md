@@ -27,12 +27,7 @@ Scikit-learn – clustering & model building
 
 Jupyter Notebook – analysis environment
 
-📂 Project Structure
-├── data/                # Raw and cleaned datasets
-├── notebooks/           # Jupyter notebooks with analysis & modeling
-├── images/              # Graphs & visualizations
-├── src/                 # Source code (functions, utilities)
-├── README.md            # Project documentation
+
 
 🔎 Workflow
 
@@ -59,8 +54,6 @@ Hourly consumption patterns
 Appliance contribution to total usage
 
 Clustering results with user groups
-
-(Add plots/images from your notebook in the images/ folder and reference them here with ![alt text](images/plot.png))
 
 🌍 Results
 
